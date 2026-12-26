@@ -3,6 +3,7 @@
 # Leeto Motloheloa
 
 > *“The net is vast and infinite.”* · Ghost in the Shell
+> ![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&color=FF69B4&width=500&lines=AI+agent+security;CTF+tooling;SQL+auditing)
 
 ![Python](https://img.shields.io/badge/Python-6B7F2A?style=for-the-badge&logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-B03A2E?style=for-the-badge&logo=rust&logoColor=white)
