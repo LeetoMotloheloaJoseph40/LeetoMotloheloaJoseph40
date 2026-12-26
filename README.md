@@ -22,5 +22,6 @@
 | [blacktoad](https://github.com/LeetoMotloheloaJoseph40/blacktoad) | Local-first SQL injection and query auditor for Windows | Rust |
 
 ---
+![snake](https://raw.githubusercontent.com/LeetoMotloheloaJoseph40/LeetoMotloheloaJoseph40/output/snake.svg)
 
 *Inspect. Analyse. Secure.*
